@@ -11,7 +11,7 @@ $email = trim($_POST['email'] ?? '');
 $senha = $_POST['senha'] ?? '';
 $confirmar = $_POST['confirmar_senha'] ?? '';
 $tipo = trim($_POST['tipo_usuario'] ?? '');
-$voltar = '<script>history.back();</script>';
+$voltar = '<br><a href="../cadastro.html">Voltar ao cadastro</a>';
 
 if ($nome === '' || $email === '' || $senha === '' || $confirmar === '' || $tipo === '') {
     die('Preencha todos os campos obrigatórios.' . $voltar);
